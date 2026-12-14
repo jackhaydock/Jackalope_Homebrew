@@ -417,6 +417,21 @@
                 "targetSchema": "1.0.0"
             },
             {
+                "json": "J:Bombard",
+                "abbreviation": "J:Bombard",
+                "color": "5e5f72",
+                "full": "Jackalope: Bombard Barbarian",
+                "authors": [
+                    "Jackalope"
+                ],
+                "convertedBy": [
+                    "Jackalope"
+                ],
+                "version": "2026.12.14.12.15",
+                "url": "https://github.com/jackhaydock/Jackalope_Homebrew",
+                "targetSchema": "1.0.0"
+            },
+            {
                 "json": "J:Battlemage",
                 "abbreviation": "J:Battlemage",
                 "color": "5e5f72",
@@ -598,7 +613,7 @@
             }
         ],
         "dateAdded": 0,
-        "dateLastModified": 1792430556.4239159
+        "dateLastModified": 1797250604.520598
     },
     "class": [
         {
@@ -8258,6 +8273,22 @@
             ]
         },
         {
+            "name": "Path of the Bombard",
+            "shortName": "Bombard",
+            "source": "J:Bombard",
+            "className": "Barbarian",
+            "classSource": "XPHB",
+            "subclassFeatures": [
+                "Path of the Bombard|Barbarian|XPHB|Bombard|J:Bombard|3",
+                "Bombastic Brilliance|Barbarian|XPHB|Bombard|J:Bombard|3",
+                "Explosive Bombard|Barbarian|XPHB|Bombard|J:Bombard|3",
+                "Going Loud|Barbarian|XPHB|Bombard|J:Bombard|6",
+                "Empowered Bombard|Barbarian|XPHB|Bombard|J:Bombard|10",
+                "Mortar Strike|Barbarian|XPHB|Bombard|J:Bombard|10",
+                "Rain Fire|Barbarian|XPHB|Bombard|J:Bombard|14"
+            ]
+        },
+        {
             "name": "Battlemage",
             "shortName": "Battlemage",
             "source": "J:Battlemage",
@@ -11620,6 +11651,120 @@
             "entries": [
                 "Starting at 15th, you can use an action to touch a magical item that has expended charges, and have it instantly regain {@dice 1d6-1} charges. To use this feature, the item must be capable of regaining charges daily.",
                 "Once you use this feature, you can't do so again until you finish a long rest or until you expend an artificer spell slot of 3rd level or higher. Expending a spell slot in this way automatically triggers a chaos effect as described in your Experimental Artifice feature."
+            ]
+        },
+        {
+            "name": "Path of the Bombard",
+            "source": "J:Bombard",
+            "className": "Barbarian",
+            "classSource": "XPHB",
+            "subclassShortName": "Bombard",
+            "subclassSource": "J:Bombard",
+            "level": 3,
+            "entries": [
+                "{@i Explode with fury as you make everything else also explode}",
+                "While many barbarians shun technology in favor of raw power, those who follow the Path of the Bombard learn to combine technology and power, with extremely destructive results. Harnessing the explosive power of nature's elements, compounding it and focusing it upon their enemies. These Barbarians are left standing as all around them are blown apart."
+            ]
+        },
+        {
+            "name": "Bombastic Brilliance",
+            "source": "J:Bombard",
+            "className": "Barbarian",
+            "classSource": "XPHB",
+            "subclassShortName": "Bombard",
+            "subclassSource": "J:Bombard",
+            "level": 3,
+            "header": 2,
+            "entries": [
+                "Starting at 3rd level, you have grown used to working around explosives. You gain the following benefits:",
+                {
+                    "type": "list",
+                    "style": "list",
+                    "items": [
+                        "You have Advantage on Ability Checks you make to identify and handle explosives safely, to recall information about them, or to investigate damage caused by explosions.",
+                        "You are immune to the {@condition Deafened|XPHB} condition.",
+                        "While raging, you are Resistant to Fire and Thunder damage.",
+                        "When using explosive items that allow creatures to make a Saving Throw against the effects, such as a {@item Bomb|XPHB} or a {@item Dynamite Stick|XPHB}, the DC for the Saving Throw equals 8 + your Proficiency Bonus + your Strength Modifier instead of the normal DC, unless it is already higher.",
+                        "When you long jump, high jump or use the Throw action on a willing Tiny or Small creature, you can utilise explosives or your bombard to increase the maximum distance by 10 feet. When you do so, the sound can be heard up to 300 feet away."
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Explosive Bombard",
+            "source": "J:Bombard",
+            "className": "Barbarian",
+            "classSource": "XPHB",
+            "subclassShortName": "Bombard",
+            "subclassSource": "J:Bombard",
+            "level": 3,
+            "header": 2,
+            "entries": [
+                "Starting at 3rd level, you can produce and wield explosive cannon-like weapons known as bombards. At the end of a Long Rest, you can produce a bombard. The bombard is heavy and unwieldy, only you can use it. You can only have one bombard at one time, creating a new one renders the old one useless.",
+                "You can use your bombard as a martial melee weapon with the Two-Handed and Heavy properties, and with the Sap weapon mastery. You can also use the bombard to make ranged weapon attack with a normal range of 20 feet and a long range of 60 feet. You use your Strength modifier for the attack and damage rolls regardless of if you make a melee or ranged attack. On a hit, the attack deals {@dice 2d6} + your Strength modifier Bludgeoning, Fire or Thunder damage (choose when you attack).",
+                "When you hit a target with a ranged weapon attack using the bombard, you can choose to create a blast of shrapnel in a 5-foot-radius Emanation from the target. All creatures and objects that aren't being worn or carried in the area take damage equal to your rage damage of the same type as the attack.",
+                {
+                    "type": "inset",
+                    "name": "Magic Bombards",
+                    "entries": [
+                        "At the DM's discretion, you might encounter magic bombards on your adventures. Such magic bombards may have similar magical effects to other magical weapons. You can use such a bombard as your Explosive Bombard. Your bombard can also benefit from spells and other effects that can target weapons, such as the {@spell Elemental Weapon|XPHB} spell."
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Going Loud",
+            "source": "J:Bombard",
+            "className": "Barbarian",
+            "classSource": "XPHB",
+            "subclassShortName": "Bombard",
+            "subclassSource": "J:Bombard",
+            "level": 6,
+            "header": 2,
+            "entries": [
+                "Starting at 6th level, as a Bonus Action, or as a Reaction to taking damage while {@condition Bloodied|XPHB}, you can expend up to three Hit Die, roll them and denote several explosives on your person. You are unharmed by this but all other creatures within 15 feet of you must make a Dexterity saving throw (DC equals 8 + your Proficiency Bonus+ your Strength modifier) or take Bludgeoning, Fire or Thunder damage (your choice) equal to the result of the roll + your Strength modifier + your rage damage if you are raging. A creature takes half as much damage on success."
+            ]
+        },
+        {
+            "name": "Empowered Bombard",
+            "source": "J:Bombard",
+            "className": "Barbarian",
+            "classSource": "XPHB",
+            "subclassShortName": "Bombard",
+            "subclassSource": "J:Bombard",
+            "level": 10,
+            "header": 2,
+            "entries": [
+                "Starting at 10th level, the damage die for your Explosive Bombard increases to {@dice 3d6}. Also, objects take double damage from attacks and blasts of shrapnel using it."
+            ]
+        },
+        {
+            "name": "Mortar Strike",
+            "source": "J:Bombard",
+            "className": "Barbarian",
+            "classSource": "XPHB",
+            "subclassShortName": "Bombard",
+            "subclassSource": "J:Bombard",
+            "level": 10,
+            "header": 2,
+            "entries": [
+                "Starting at 10th level, when you use your Explosive Bombard to create a blast of shrapnel and use a Brutal Strike on the attack, you can impose the chosen effect on all creatures and objects in the area that take damage as well as the target.",
+                "You can do this a number of times equal to your Strength modifier, regaining all expended uses at the end of a {@variantrule Long Rest|XPHB}."
+            ]
+        },
+        {
+            "name": "Rain Fire",
+            "source": "J:Bombard",
+            "className": "Barbarian",
+            "classSource": "XPHB",
+            "subclassShortName": "Bombard",
+            "subclassSource": "J:Bombard",
+            "level": 14,
+            "header": 2,
+            "entries": [
+                "Starting at 14th level, you can use an Action to launch a cluster of explosive shells into the sky and rain destruction below. Choose up to three points you can see within 60 feet. Each creature within a 20-foot-radius Sphere centred on each of those points must make a Dexterity Saving Throw (DC equals 8 + your Proficiency Bonus + your Strength Modifier) or take a number of d6s equal to your Barbarian level of Fire or Thunder damage (your choice) and be {@condition Deafened|XPHB} for one minute. If a creature is within more than one sphere, it has Disadvantage on this Saving Throw but is still affected only once. On a success, a creature takes half damage and is not {@condition Deafened|XPHB}.",
+                "If you use Relentless Rage as a result of taking damage from this feature, you automatically succeed on the Saving Throw and do not increase the DC.",
+                "Once you use this feature, you cannot do so again until you finish a {@variantrule Long Rest|XPHB}."
             ]
         },
         {
