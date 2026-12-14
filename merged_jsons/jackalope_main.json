@@ -115,7 +115,7 @@
                 "convertedBy": [
                     "Jackalope"
                 ],
-                "version": "2026.10.19.17.22",
+                "version": "2026.12.14.12.28",
                 "url": "https://github.com/jackhaydock/Jackalope_Homebrew",
                 "targetSchema": "1.0.0"
             },
@@ -613,7 +613,7 @@
             }
         ],
         "dateAdded": 0,
-        "dateLastModified": 1797250604.520598
+        "dateLastModified": 1797251514.5227637
     },
     "class": [
         {
@@ -52582,6 +52582,95 @@
                             "name": "Multiplex Machine",
                             "entries": [
                                 "You know the {@spell Snare|XGE} spell and can cast it once without a spell slot, regaining the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have. Your spellcasting ability for this spell is the one you increased with this feat."
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Junkyard Brawler",
+            "source": "J:General",
+            "category": "O",
+            "entries": [
+                "You learn to make the most of whatever you can get your hands on. You gain the following benefits.",
+                {
+                    "type": "list",
+                    "style": "list-hang-notitle",
+                    "items": [
+                        {
+                            "type": "item",
+                            "name": "Improvised Weaponry",
+                            "entries": [
+                                "You have proficiency with improvised weapons and can use your choice of Strength or Dexterity for attack an damage rolls made with them. In addition, when you hit with an improvised weapon, you deal damage equal to {@dice 1d6} plus the ability modifier you used for the attack instead of the normal damage. If the attack used two hands, the {@dice 1d6} increases to {@dice 1d8}."
+                            ]
+                        },
+                        {
+                            "type": "item",
+                            "name": "Improvised Mastery",
+                            "entries": [
+                                "Whenever you would choose a weapon for the Weapon Mastery feature, you can instead choose one of the following properties; {@itemMastery Pull|J:General}, {@itemMastery Push|XHPB}, {@itemMastery Sap|XPHB}, {@itemMastery Slow|XPHB} or {@itemMastery Topple|XPHB}. You can use one of your chosen properties on any attack you make with an improvised weapon, provided you aren't already using a mastery property on that attack."
+                            ]
+                        },
+                        {
+                            "type": "item",
+                            "name": "Scrappy Brutality",
+                            "entries": [
+                                "Whenever you roll a damage die for an attack with an improvised weapon, you can treat any 1s on the dice as 2s."
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Junkyard Champion",
+            "source": "J:General",
+            "category": "G",
+            "prerequisite": [
+                {
+                    "feat": [
+                        "Junkyard Brawler|J:General"
+                    ]
+                }
+            ],
+            "ability": [
+                {
+                    "choose": {
+                        "from": [
+                            "str",
+                            "dex",
+                            "con"
+                        ]
+                    }
+                }
+            ],
+            "entries": [
+                "You gain the following benefits.",
+                {
+                    "type": "list",
+                    "style": "list-hang-notitle",
+                    "items": [
+                        {
+                            "type": "item",
+                            "name": "Improved Damage",
+                            "entries": [
+                                "The damage die for your attacks with improvised weapons increases to {@dice 1d8} (or {@dice 1d10} if the attack used two hands)."
+                            ]
+                        },
+                        {
+                            "type": "item",
+                            "name": "Improvised Guard",
+                            "entries": [
+                                "When you are not holding weapons or a {@item Shield|XPHB} in either hand, but you are holding one or more items that could be used as an improvised weapon, you have a +1 bonus to your Armor Class."
+                            ]
+                        },
+                        {
+                            "type": "item",
+                            "name": "Arcane Adaption",
+                            "entries": [
+                                "At the end of a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB} , you can touch a magic melee weapon and bind the magic to yourself. You can use the effects of the weapon with attacks you make with improvised weapons. For example, you can touch a {@item +1 Shortsword|XPHB} and gain a +1 bonus to your attack and damage rolls with improvised weapons.",
+                                "The weapon is still the source of the magic, it must be on your person to gain the benefit. It still requires attunement if it does normally. The weapon still holds one set of charges if any, even if you expend those charges with different improvised weapons. You can only gain this benefit with one weapon at a time, ending the effect on one if you bind to another."
                             ]
                         }
                     ]
